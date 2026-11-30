@@ -112,7 +112,7 @@ body{
 
 /* Manual APK install steps (Android sideload walkthrough) */
 .install-grid{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.install-grid li{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px;box-shadow:var(--shadow)}
+.install-grid li{padding:0;display:flex;flex-direction:column;gap:10px}
 .install-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;border:1px solid var(--line);background:var(--surface-2)}
 .install-grid div{display:flex;align-items:flex-start;gap:8px}
 .install-grid span{flex-shrink:0;width:22px;height:22px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font:800 11px Manrope;display:grid;place-items:center}
@@ -214,13 +214,16 @@ body{
 .plan-card.featured .plan-features li:before{background:var(--gold)}
 
 /* Register */
-.register-box{padding:50px;border:1px solid var(--line);border-radius:28px;background:var(--surface);box-shadow:var(--shadow)}
+.register-box{padding:0}
 .register-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .register-grid.steps-5{grid-template-columns:repeat(5,1fr)}
-.register-step{display:flex;gap:12px}
+.register-step{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px}
+.register-step:not(:last-child)::before{
+  content:'';position:absolute;top:17px;right:50%;width:calc(100% + 18px);height:1px;background:rgba(34,30,24,.2);
+}
 .register-step>span{
   width:34px;height:34px;flex:0 0 34px;border-radius:50%;display:grid;place-items:center;
-  background:var(--accent);color:var(--accent-ink);font:800 12px Manrope;
+  background:var(--accent);color:var(--accent-ink);font:800 12px Manrope;position:relative;z-index:1;
 }
 .register-step h3{font-size:14px;margin:0 0 4px}
 .register-step p{font-size:12px;color:var(--muted);margin:0}
@@ -232,7 +235,7 @@ body{
 /* FAQ */
 .faq-list{display:flex;flex-direction:column;gap:12px;max-width:760px}
 .faq-item{
-  border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:6px 22px;
+  border-bottom:1px solid var(--line);padding:2px 0;
 }
 .faq-item summary{
   list-style:none;cursor:pointer;padding:16px 0;font-size:15px;font-weight:700;color:var(--ink);
@@ -351,7 +354,7 @@ footer p{font-size:10px;color:var(--muted)}
   .actions{flex-direction:column}
   .cards,.register-grid,.register-grid.steps-5,.wash-cards,.plan-cards{grid-template-columns:1fr}
   .register-box{padding:24px}
-  .faq-item{padding:4px 16px}
+  .faq-item{padding:2px 0}
   .download{padding:32px 22px}
   .download-btn{
   width:100%;
@@ -770,5 +773,10 @@ footer p{font-size:10px;color:var(--muted)}
   }
 }
 
+@media(max-width:900px){
+  .register-grid.steps-5{grid-template-columns:1fr;gap:16px}
+  .register-step{flex-direction:row;text-align:start;align-items:flex-start;gap:12px}
+  .register-step:not(:last-child)::before{display:none}
+}
 
 
