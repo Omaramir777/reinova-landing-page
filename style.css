@@ -80,7 +80,6 @@ body{
 @media (prefers-reduced-motion: reduce){
   .nav-btn::after,.primary::after,.download-btn::after{animation:none;display:none;}
 }
-.nav-btn:hover,.primary:hover{
 .nav-btn:hover,.primary:hover{transform:translateY(-2px);box-shadow:0 16px 30px rgba(18,59,109,.24)}
 
 /* Hero */
