@@ -45,7 +45,7 @@ body{
   border-bottom:1px solid var(--line);
 }
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);direction:ltr}
-.logo-img{width:112px;height:68px;object-fit:contain;object-position:center}
+.logo-img{width:132px;height:66px;object-fit:cover;object-position:center 33%}
 .brand-names{display:block;line-height:1.05}
 .brand-names strong{font:800 16px Manrope;letter-spacing:1px}
 .brand-names small{display:block;color:var(--muted);font-size:9px;margin-top:5px}
