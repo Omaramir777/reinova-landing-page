@@ -4,13 +4,19 @@ document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click
   if (el) { e.preventDefault(); el.scrollIntoView({ behavior: 'smooth' }); }
 }));
 
-// Add decorative water-drip dividers to each major section (runs once, not on scroll)
-document.querySelectorAll('.section, .hero, .download').forEach(sec => {
-  const drip = document.createElement('div');
-  drip.className = 'water-drip';
-  drip.innerHTML = '<span></span><span></span><span></span>';
-  sec.prepend(drip);
-});
+// Mobile menu
+const navToggle = document.querySelector('.nav-toggle');
+const navMenu = document.querySelector('.nav nav');
+if (navToggle && navMenu) {
+  navToggle.addEventListener('click', () => {
+    const open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open);
+  });
+  navMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    navMenu.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+  }));
+}
 
 // Reveal sections on scroll
 const revealEls = document.querySelectorAll('.reveal-on-scroll, .section, .hero, .download');
