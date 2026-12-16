@@ -407,7 +407,30 @@ footer p{font-size:10px;color:var(--muted)}
 .pdf-page{position:relative;width:100%;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);overflow:hidden;scroll-margin-top:96px}
 .pdf-page canvas{display:block;width:100%;height:auto}
 .reader-msg{text-align:center;color:var(--muted);font-size:14px}
-@media(max-width:900px){.chapter-list{grid-template-columns:1fr}.guide-card{flex-direction:column;text-align:center}.guide-card .actions{justify-content:center}}
+/* Hero with app preview */
+.hero{grid-template-columns:1.05fr .95fr;gap:24px;align-items:center;justify-items:stretch;text-align:start;overflow:hidden;padding-bottom:20px}
+.hero-copy{max-width:none}
+.hero-text{margin-left:0;margin-right:0}
+.hero .actions,.hero .trust-row{justify-content:flex-start}
+.trust-row span{padding-right:0;padding-inline-start:16px}
+.trust-row span:before{right:auto;inset-inline-start:0}
+.hero-visual{position:relative;align-self:end}
+.hero-visual::before{content:"";position:absolute;inset:6% 2% 0;background:radial-gradient(closest-side,rgba(18,59,109,.18),transparent);z-index:0}
+.hero-visual img{position:relative;z-index:1;display:block;width:100%;max-width:540px;height:auto;margin-inline:auto;-webkit-mask-image:linear-gradient(#000 75%,transparent);mask-image:linear-gradient(#000 75%,transparent)}
+@media(max-width:900px){.hero{grid-template-columns:1fr;text-align:center}.hero-text{margin-inline:auto}.hero .actions,.hero .trust-row{justify-content:center}.hero-visual img{max-width:380px}}
+
+/* Language switch and English (LTR) */
+.nav nav a.lang-switch{color:var(--accent);font-weight:800}
+html[lang="en"] *{font-family:Manrope,Arial,sans-serif}
+html[dir="ltr"] .logo-en{width:auto;height:52px;object-fit:contain}
+html[lang="en"] .plan-price .old-price::before{content:attr(data-old) " EGP"}
+html[dir="ltr"] .plan-features li{padding-right:0;padding-left:18px}
+html[dir="ltr"] .plan-features li:before{right:auto;left:0}
+html[dir="ltr"] .wash-price span{margin-right:0;margin-left:4px}
+html[dir="ltr"] .plan-badge{left:auto;right:16px}
+html[dir="ltr"] .wash-process-number{left:auto;right:12px}
+html[dir="ltr"] .register-step:not(:last-child)::before{right:auto;left:50%}
+@media(max-width:900px){html[dir="ltr"] .register-step:not(:last-child)::before{right:auto;left:14.5px}}
 
 /* Pricing tabs */
 .tabs{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;width:fit-content;max-width:100%;margin:0 auto 26px;padding:5px;background:var(--surface-2);border-radius:99px}
