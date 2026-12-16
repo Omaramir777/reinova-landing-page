@@ -401,8 +401,12 @@ footer p{font-size:10px;color:var(--muted)}
 .chapter-list a{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--surface);font-size:14px;font-weight:700;transition:border-color .2s,transform .2s}
 .chapter-list a:hover{border-color:var(--accent);transform:translateY(-2px)}
 .chapter-list span{flex-shrink:0;width:26px;height:26px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font:800 12px Manrope;display:grid;place-items:center}
-.pdf-frame{display:block;width:100%;height:80vh;min-height:520px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
-@media(max-width:900px){.pdf-frame{display:none}.chapter-list{grid-template-columns:1fr}.guide-card{flex-direction:column;text-align:center}.guide-card .actions{justify-content:center}}
+.reader-wrap{padding-top:24px}
+.reader{max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:16px;scroll-margin-top:90px}
+.pdf-page{position:relative;width:100%;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);overflow:hidden;scroll-margin-top:96px}
+.pdf-page canvas{display:block;width:100%;height:auto}
+.reader-msg{text-align:center;color:var(--muted);font-size:14px}
+@media(max-width:900px){.chapter-list{grid-template-columns:1fr}.guide-card{flex-direction:column;text-align:center}.guide-card .actions{justify-content:center}}
 }
 /* Water-drip scroll effect — lightweight, plays once per section, GPU-only transforms */
 .water-drip{
