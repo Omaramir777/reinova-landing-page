@@ -36,7 +36,7 @@
       <h1>دليل استخدام تطبيق Reinova</h1>
       <p>كل ما تحتاجه لحجز غسيل سيارتك والدفع ومتابعته، خطوة بخطوة.</p>
       <div class="actions guide-actions">
-        <a class="primary" href="guide/reinova-user-guide.pdf" target="_blank" rel="noopener">اقرأ الدليل</a>
+        <a class="primary" href="#reader">اقرأ الدليل</a>
         <a class="secondary" href="guide/reinova-user-guide.pdf" download>حمّل الدليل PDF</a>
       </div>
     </section>
@@ -44,24 +44,24 @@
     <section class="section">
       <div class="section-head"><h2>اختار الجزء اللي تحتاجه</h2></div>
       <ol class="chapter-list">
-        <li><a href="guide/reinova-user-guide.pdf#page=3" target="_blank" rel="noopener"><span>1</span>مرحبًا بك في Reinova</a></li>
-        <li><a href="guide/reinova-user-guide.pdf#page=4" target="_blank" rel="noopener"><span>2</span>البدء: إنشاء الحساب وتسجيل الدخول</a></li>
-        <li><a href="guide/reinova-user-guide.pdf#page=7" target="_blank" rel="noopener"><span>3</span>الشاشة الرئيسية</a></li>
-        <li><a href="guide/reinova-user-guide.pdf#page=8" target="_blank" rel="noopener"><span>4</span>سياراتي</a></li>
-        <li><a href="guide/reinova-user-guide.pdf#page=9" target="_blank" rel="noopener"><span>5</span>حجز غسلة واحدة</a></li>
-        <li><a href="guide/reinova-user-guide.pdf#page=10" target="_blank" rel="noopener"><span>6</span>الدفع مقابل الغسلة</a></li>
-        <li><a href="guide/reinova-user-guide.pdf#page=11" target="_blank" rel="noopener"><span>7</span>الباقات الفردية والعائلية</a></li>
-        <li><a href="guide/reinova-user-guide.pdf#page=15" target="_blank" rel="noopener"><span>8</span>حجوزاتي وتفاصيل الحجز</a></li>
-        <li><a href="guide/reinova-user-guide.pdf#page=18" target="_blank" rel="noopener"><span>9</span>الإيصالات والمبالغ المستحقة</a></li>
-        <li><a href="guide/reinova-user-guide.pdf#page=19" target="_blank" rel="noopener"><span>10</span>الإشعارات</a></li>
-        <li><a href="guide/reinova-user-guide.pdf#page=20" target="_blank" rel="noopener"><span>11</span>الحساب والملف الشخصي</a></li>
-        <li><a href="guide/reinova-user-guide.pdf#page=21" target="_blank" rel="noopener"><span>12</span>الدعم</a></li>
-        <li><a href="guide/reinova-user-guide.pdf#page=22" target="_blank" rel="noopener"><span>13</span>حل المشكلات والأسئلة الشائعة</a></li>
+        <li><a href="#page-3"><span>1</span>مرحبًا بك في Reinova</a></li>
+        <li><a href="#page-4"><span>2</span>البدء: إنشاء الحساب وتسجيل الدخول</a></li>
+        <li><a href="#page-7"><span>3</span>الشاشة الرئيسية</a></li>
+        <li><a href="#page-8"><span>4</span>سياراتي</a></li>
+        <li><a href="#page-9"><span>5</span>حجز غسلة واحدة</a></li>
+        <li><a href="#page-10"><span>6</span>الدفع مقابل الغسلة</a></li>
+        <li><a href="#page-11"><span>7</span>الباقات الفردية والعائلية</a></li>
+        <li><a href="#page-15"><span>8</span>حجوزاتي وتفاصيل الحجز</a></li>
+        <li><a href="#page-18"><span>9</span>الإيصالات والمبالغ المستحقة</a></li>
+        <li><a href="#page-19"><span>10</span>الإشعارات</a></li>
+        <li><a href="#page-20"><span>11</span>الحساب والملف الشخصي</a></li>
+        <li><a href="#page-21"><span>12</span>الدعم</a></li>
+        <li><a href="#page-22"><span>13</span>حل المشكلات والأسئلة الشائعة</a></li>
       </ol>
     </section>
 
-    <section class="section">
-      <object class="pdf-frame" data="guide/reinova-user-guide.pdf#view=FitH" type="application/pdf" aria-label="دليل استخدام تطبيق Reinova"><p>متصفحك مش بيعرض ملفات PDF. <a href="guide/reinova-user-guide.pdf">افتح الدليل من هنا</a>.</p></object>
+    <section class="section reader-wrap">
+      <div id="reader" class="reader"><p class="reader-msg">جاري تحميل الدليل…</p></div>
     </section>
   </main>
 
@@ -77,6 +77,8 @@
     <p>© 2026 Reinova. Smart car wash, wherever you are.</p>
   </footer>
   <button id="backToTop" aria-label="ارجع لأول الصفحة">↑</button>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
   <script src="script.js"></script>
+  <script src="guide.js"></script>
 </body>
 </html>
