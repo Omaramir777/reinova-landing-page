@@ -407,6 +407,23 @@ footer p{font-size:10px;color:var(--muted)}
 .pdf-page canvas{display:block;width:100%;height:auto}
 .reader-msg{text-align:center;color:var(--muted);font-size:14px}
 @media(max-width:900px){.chapter-list{grid-template-columns:1fr}.guide-card{flex-direction:column;text-align:center}.guide-card .actions{justify-content:center}}
+
+/* Pricing tabs */
+.tabs{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;width:fit-content;max-width:100%;margin:0 auto 26px;padding:5px;background:var(--surface-2);border-radius:99px}
+.tab{white-space:nowrap;font:800 14px Cairo;color:var(--muted);background:transparent;border:0;border-radius:99px;padding:10px 22px;cursor:pointer;transition:background .2s,color .2s}
+.tab:hover{color:var(--accent)}
+.tab.active{background:var(--accent);color:var(--accent-ink);box-shadow:0 8px 18px rgba(18,59,109,.2)}
+.tabs.sub{background:transparent;border:1px solid var(--line);margin-bottom:22px}
+.tabs.sub .tab{font-size:13px;padding:8px 18px}
+.tab-panel{display:none}
+.tab-panel.active{display:block;animation:tab-in .3s ease}
+@keyframes tab-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.tab-note{text-align:center;color:var(--muted);font-size:13px;margin:0 auto 16px;max-width:520px}
+.plan-cards.cols-2{grid-template-columns:repeat(2,1fr);max-width:640px;margin:0 auto}
+.discount-tag{display:inline-block;align-self:flex-start;width:fit-content;background:rgba(185,138,70,.14);color:var(--gold);font-size:11px;font-weight:800;border-radius:99px;padding:2px 10px;margin-bottom:4px}
+.plan-note{font-size:11px;color:var(--muted);margin:2px 0 12px;line-height:1.5}
+@media(max-width:560px){.tab{padding:9px 14px;font-size:13px}.plan-cards.cols-2{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.tab-panel.active{animation:none}}
 }
 /* Water-drip scroll effect — lightweight, plays once per section, GPU-only transforms */
 .water-drip{
