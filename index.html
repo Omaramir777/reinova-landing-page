@@ -62,7 +62,12 @@
         <p>احجز غسلة واحدة وقت ما تحتاج، أو اشترك في باقة شهرية توفرلك أكتر.</p>
       </div>
 
-      <h3 class="pricing-sub-title">غسلة المرة الواحدة</h3>
+      <div class="tabs" role="tablist" data-group="main">
+        <button class="tab active" role="tab" data-target="tab-wash">غسلة المرة الواحدة</button>
+        <button class="tab" role="tab" data-target="tab-packages">الباقات الشهرية</button>
+      </div>
+
+      <div class="tab-panel active" data-group="main" id="tab-wash">
       <div class="wash-cards">
         <article class="wash-card">
           <div class="tile-icon tone-2"><svg viewBox="0 0 24 24"><path d="M4 11l1.6-5H17l2 5"/><path d="M3 11h18v5H3z"/><circle cx="7.5" cy="16" r="1.3"/><circle cx="16.5" cy="16" r="1.3"/></svg></div>
@@ -83,8 +88,15 @@
           <p>مواد متخصصة بتشيل البقع الصعبة والوسخ المتراكم اللي مش بيطلع بالأساليب العادية.</p>
         </article>
       </div>
+      </div>
 
-      <h3 class="pricing-sub-title">الباقات الشهرية</h3>
+      <div class="tab-panel" data-group="main" id="tab-packages">
+      <div class="tabs sub" role="tablist" data-group="pk">
+        <button class="tab active" role="tab" data-target="pk-single">باقة سيارة واحدة</button>
+        <button class="tab" role="tab" data-target="pk-family">باقة عائلية</button>
+      </div>
+
+      <div class="tab-panel active" data-group="pk" id="pk-single">
       <div class="plan-cards">
         <article class="plan-card">
           <div class="tile-icon tone-1"><svg viewBox="0 0 24 24"><path d="M5 17V8l2-3h10l2 3v9"/><path d="M5 17h14M8 17v2M16 17v2"/></svg></div>
@@ -135,6 +147,78 @@
             <li>جدولة شهرية تلقائية</li>
           </ul>
         </article>
+      </div>
+      </div>
+
+      <div class="tab-panel" data-group="pk" id="pk-family">
+        <p class="tab-note">سعر واحد للعائلة كلها. اختار عدد السيارات والباقة، وكل سيارة بتاخد الغسلات المذكورة.</p>
+        <div class="tabs sub" role="tablist" data-group="fam">
+          <button class="tab active" role="tab" data-target="fam-2">سيارتين</button>
+          <button class="tab" role="tab" data-target="fam-3">3 سيارات</button>
+        </div>
+
+        <div class="tab-panel active" data-group="fam" id="fam-2">
+        <div class="plan-cards cols-2">
+          <article class="plan-card">
+            <h4>الأساسية</h4>
+            <p class="plan-tagline">4 غسلات ( 3 غسلات خارجية + 1 غسيل شامل )</p>
+            <span class="discount-tag">خصم <bdi dir="ltr">12.5%</bdi></span>
+            <div class="plan-price"><del class="old-price" data-old="800"></del>700<span>ج.م / شهريًا</span></div>
+            <p class="plan-note">سعر إجمالي واحد لـ 2 سيارات (الغسلات أدناه لكل سيارة)</p>
+            <ul class="plan-features">
+              <li>3 غسلات خارجية / شهريًا</li>
+              <li>1 غسلة شاملة (خارجي + داخلي) / شهريًا</li>
+              <li>مرونة في اليوم والوقت</li>
+              <li>جدولة شهرية تلقائية</li>
+            </ul>
+          </article>
+          <article class="plan-card">
+            <h4>الذهبية</h4>
+            <p class="plan-tagline">8 غسلات ( 6 غسلات خارجية + 2 غسيل شامل )</p>
+            <span class="discount-tag">خصم <bdi dir="ltr">25%</bdi></span>
+            <div class="plan-price"><del class="old-price" data-old="1600"></del>1200<span>ج.م / شهريًا</span></div>
+            <p class="plan-note">سعر إجمالي واحد لـ 2 سيارات (الغسلات أدناه لكل سيارة)</p>
+            <ul class="plan-features">
+              <li>6 غسلات خارجية / شهريًا</li>
+              <li>2 غسلة شاملة (خارجي + داخلي) / شهريًا</li>
+              <li>مرونة في اليوم والوقت</li>
+              <li>جدولة شهرية تلقائية</li>
+            </ul>
+          </article>
+        </div>
+        </div>
+
+        <div class="tab-panel" data-group="fam" id="fam-3">
+        <div class="plan-cards cols-2">
+          <article class="plan-card">
+            <h4>الأساسية</h4>
+            <p class="plan-tagline">4 غسلات ( 3 غسلات خارجية + 1 غسيل شامل )</p>
+            <span class="discount-tag">خصم <bdi dir="ltr">17.5%</bdi></span>
+            <div class="plan-price"><del class="old-price" data-old="1200"></del>990<span>ج.م / شهريًا</span></div>
+            <p class="plan-note">سعر إجمالي واحد لـ 3 سيارات (الغسلات أدناه لكل سيارة)</p>
+            <ul class="plan-features">
+              <li>3 غسلات خارجية / شهريًا</li>
+              <li>1 غسلة شاملة (خارجي + داخلي) / شهريًا</li>
+              <li>مرونة في اليوم والوقت</li>
+              <li>جدولة شهرية تلقائية</li>
+            </ul>
+          </article>
+          <article class="plan-card">
+            <h4>الذهبية</h4>
+            <p class="plan-tagline">8 غسلات ( 6 غسلات خارجية + 2 غسيل شامل )</p>
+            <span class="discount-tag">خصم <bdi dir="ltr">35%</bdi></span>
+            <div class="plan-price"><del class="old-price" data-old="2400"></del>1560<span>ج.م / شهريًا</span></div>
+            <p class="plan-note">سعر إجمالي واحد لـ 3 سيارات (الغسلات أدناه لكل سيارة)</p>
+            <ul class="plan-features">
+              <li>6 غسلات خارجية / شهريًا</li>
+              <li>2 غسلة شاملة (خارجي + داخلي) / شهريًا</li>
+              <li>مرونة في اليوم والوقت</li>
+              <li>جدولة شهرية تلقائية</li>
+            </ul>
+          </article>
+        </div>
+        </div>
+      </div>
       </div>
     </section>
 
