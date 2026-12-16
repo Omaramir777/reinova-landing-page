@@ -46,5 +46,16 @@ if (backToTop) {
       ticking = true;
     }
   });
-  backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 }
+
+// Tabs (pricing)
+document.querySelectorAll('.tabs').forEach(bar => {
+  const group = bar.dataset.group;
+  bar.querySelectorAll('.tab').forEach(btn => btn.addEventListener('click', () => {
+    bar.querySelectorAll('.tab').forEach(b => b.classList.toggle('active', b === btn));
+    document.querySelectorAll('.tab-panel[data-group="' + group + '"]').forEach(p => {
+      p.classList.toggle('active', p.id === btn.dataset.target);
+    });
+  }));
+});
